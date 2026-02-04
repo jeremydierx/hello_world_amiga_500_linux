@@ -1,0 +1,10 @@
+# Build artifacts
+*.bin
+*.adf
+*.hfe
+*.o
+build/
+
+# IDE files
+*.code-workspace
+.vscode/
